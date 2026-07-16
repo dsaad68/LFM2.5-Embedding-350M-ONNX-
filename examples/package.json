@@ -1,0 +1,14 @@
+{
+  "name": "lfm25-embedding-onnx-examples",
+  "version": "1.0.1",
+  "private": true,
+  "type": "module",
+  "description": "TypeScript example: run LFM2.5-Embedding-350M ONNX under onnxruntime-web",
+  "scripts": {
+    "embed": "bun run embed.ts"
+  },
+  "dependencies": {
+    "@huggingface/transformers": "^3.7.6",
+    "onnxruntime-web": "^1.23.0"
+  }
+}
